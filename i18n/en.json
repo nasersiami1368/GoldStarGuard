@@ -1,0 +1,7 @@
+{
+    "START_MSG": "Welcome ✨ You can now use the bot commands.",
+    "BAN_MSG": "User has been banned.",
+    "UNBAN_MSG": "User has been unbanned.",
+    "WARN_MSG": "User received a warning.",
+    "FLOOD_MSG": "Flood detected!"
+}
